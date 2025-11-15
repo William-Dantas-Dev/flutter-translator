@@ -1,0 +1,24 @@
+name: translator
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mlkit_translation: ^0.13.0
+  flutter_riverpod: ^2.6.1
+  clipboard: ^2.0.2
+  fluttertoast: ^9.0.0
+  flutter_tts: ^4.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
